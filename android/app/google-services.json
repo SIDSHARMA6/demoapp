@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "722955308887",
+    "project_id": "fir-b22d8",
+    "storage_bucket": "fir-b22d8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:722955308887:android:62fdb7137f4c4c86c23812",
+        "android_client_info": {
+          "package_name": "com.example.demowhatsapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBKuNOCce7zB3OKS5AbX4e2m7LqcU6GEms"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
